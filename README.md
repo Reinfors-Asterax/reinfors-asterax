@@ -43,7 +43,7 @@ I’m a hobby developer who loves working with **JavaScript**, **Node.js**, and 
 
 | Top Languages | GitHub Stats |
 | :---: | :---: |
-| <img src="https://github-readme-stats-rihanss-projects.vercel.app/api/top-langs/?username=Reinfors-Asterax&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=18000" alt="Top Langs" /> | <img src="https://github-readme-stats-rihanss-projects.vercel.app/api?username=Reinfors-Asterax&theme=tokyonight&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&cache_seconds=1800" alt="Stats" /> |
+| <img src="https://github-readme-stats-Reinfors-Asterax-projects.vercel.app/api/top-langs/?username=Reinfors-Asterax&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=18000" alt="Top Langs" /> | <img src="https://github-readme-stats-Reinfors-Asterax-projects.vercel.app/api?username=Reinfors-Asterax&theme=tokyonight&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&cache_seconds=1800" alt="Stats" /> |
 
 **Note:** "Top Languages" is simply a metric based on the languages used across my code, both public and private, and does not necessarily reflect my experience or level of proficiency in each language
 <br/>
@@ -52,8 +52,10 @@ I’m a hobby developer who loves working with **JavaScript**, **Node.js**, and 
 
 | 📚 Project | 🪪 Language | ⭐ Stars | ⚙️ Forks | ⚖️ License |
 | :--- | :---: | :---: | :---: | :---: |
-| **[Discord Example Bot](https://github.com/Rihanss/discordbot-example-v14)** | ![NodeJS](https://img.shields.io/badge/Node.js-v20-green?style=flat-square) | ![Stars](https://img.shields.io/github/stars/Rihanss/discordbot-example-v14?style=flat-square) | ![Forks](https://img.shields.io/github/forks/Rihanss/discordbot-example-v14?style=flat-square) | ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square) |
-| **[Discord Holo Bot](https://github.com/Rihanss/holobot)** | ![NodeJS](https://img.shields.io/badge/Node.js-v16-green?style=flat-square) | ![Stars](https://img.shields.io/github/stars/Rihanss/holobot?style=flat-square) | ![Forks](https://img.shields.io/github/forks/Rihanss/holobot?style=flat-square) | ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square) |
+| **[Discord Example Bot](https://github.com/Reinfors-Asterax/discordbot-example-v14)** | ![NodeJS](https://img.shields.io/badge/Node.js-v20-green?style=flat-square) | ![Stars](https://img.shields.io/github/stars/Reinfors-Asterax/discordbot-example-v14?style=flat-square) | ![Forks](https://img.shields.io/github/forks/Reinfors-Asterax/discordbot-example-v14?style=flat-square) | ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square) |
+| **[Discord Holo Bot](https://github.com/Reinfors-Asterax/holobot)** | ![NodeJS](https://img.shields.io/badge/Node.js-v16-green?style=flat-square) | ![Stars](https://img.shields.io/github/stars/Reinfors-Asterax/holobot?style=flat-square) | ![Forks](https://img.shields.io/github/forks/Reinfors-Asterax/holobot?style=flat-square) | ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square) |
+| **[Ornis - Elite Dangerous BGS](https://github.com/Reinfors-Asterax/ornis-bgs)** | ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat-square&logo=typescript&logoColor=white) | ![Stars](https://img.shields.io/github/stars/Reinfors-Asterax/ornis-bgs?style=flat-square) | ![Forks](https://img.shields.io/github/forks/Reinfors-Asterax/ornis-bgs?style=flat-square) | ![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square) |
+
 
 <br/>
 
